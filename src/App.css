@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
+.home-dash-left::before {
+    content:'';
+    position: absolute;
+    width: 20px;
+    height: 1px;
+    left: -15px;
+    top: 10px;
+    background-color: rgb(238, 178, 68);
+}
+
+.home-dash-left::after {
+    content:'';
+    position: absolute;
+    width: 20px;
+    height: 1px;
+    right: -30px;
+    top: 10px;
+    background-color: rgb(238, 178, 68);
+}
+
+/* .img-about::before {
+    content: '';
+    position: absolute;
+    border: 1px solid blue;
+    width: 20px;
+    height: 100px;
+} */
